@@ -18,6 +18,10 @@ To update within the same variant, flash the newer zip in TWRP without
 wiping, or use Settings > System > System updates > Install local
 update.
 
+## Support
+
+XDA: [eightscrow](https://xdaforums.com/m/eightscrow.12966257/)
+
 ## Sources
 
 - Kernel: https://github.com/eightscrow/android_kernel_samsung_exynos5420

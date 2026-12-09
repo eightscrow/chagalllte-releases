@@ -2,6 +2,8 @@
 
 Builds for the Samsung Galaxy Tab S 10.5 LTE (SM-T805 / chagalllte).
 
+### If there are ever any updates, they will be released here.
+
 ## Installation
 
 Use TWRP 3.7.0_9-0 for chagalllte (https://dl.twrp.me/chagalllte/).
@@ -17,15 +19,3 @@ GApps):
 To update within the same variant, flash the newer zip in TWRP without
 wiping, or use Settings > System > System updates > Install local
 update.
-
-## Support
-
-XDA: [eightscrow](https://xdaforums.com/m/eightscrow.12966257/)
-
-## Sources
-
-- Kernel: https://github.com/eightscrow/android_kernel_samsung_exynos5420
-- chagalllte: https://github.com/eightscrow/android_device_samsung_chagalllte
-- chagall-common: https://github.com/eightscrow/android_device_samsung_chagall-common
-- universal5420-common: https://github.com/eightscrow/android_device_samsung_universal5420-common
-- hardware/samsung: https://github.com/eightscrow/android_hardware_samsung

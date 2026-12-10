@@ -2,7 +2,7 @@
 
 Builds for the Samsung Galaxy Tab S 10.5 LTE (SM-T805 / chagalllte).
 
-### If there are ever any updates, they will be released here.
+I might pick this up again in early 2027. If I do, new builds will be published here.
 
 ## Installation
 
@@ -19,3 +19,7 @@ GApps):
 To update within the same variant, flash the newer zip in TWRP without
 wiping, or use Settings > System > System updates > Install local
 update.
+
+## Discord
+
+*An invite may be added here later.*

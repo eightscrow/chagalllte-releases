@@ -2,8 +2,6 @@
 
 Builds for the Samsung Galaxy Tab S 10.5 LTE (SM-T805 / chagalllte).
 
-I might pick this up again in early 2027. If I do, new builds will be published here.
-
 ## Installation
 
 Use TWRP 3.7.0_9-0 for chagalllte (https://dl.twrp.me/chagalllte/).

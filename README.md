@@ -20,6 +20,11 @@ To update within the same variant, flash the newer zip in TWRP without
 wiping, or use Settings > System > System updates > Install local
 update.
 
+## Source
+
+- Kernel: [android_kernel_samsung_exynos5420](https://github.com/eightscrow/android_kernel_samsung_exynos5420) (`lineage-24.0`)
+
 ## Discord
 
 *An invite may be added here later.*
+

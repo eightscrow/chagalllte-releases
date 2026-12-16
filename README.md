@@ -24,5 +24,5 @@ update.
 
 ## Discord
 
-*An invite may be added here later.*
+[Join the Discord server](https://discord.gg/wqtkCqFAES)
 
